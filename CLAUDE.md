@@ -14,7 +14,7 @@ Built from the tinyterminal-site template. Game content source: kikanshathomas/u
 - QA & Security owns every product's changelog (changelog.md / changelog.txt, including store release notes) and punchi.tv's What's New (punchi-site src/lib/whats-new.ts). Other departments do not edit them; QA updates them as its own PR when work ships.
 
 ## Content (v1, filled 2026-11-17)
-Every v1 placeholder is filled from ubersoft-company commit 28c08c8c (`games/tiny-station/`), as copied into this repo's `content/company-sync` branch (PR #2). `content/` is never committed here; `_config.yml` excludes it in case it is.
+Every v1 placeholder is filled from ubersoft-company commit 28c08c8c (`games/tiny-station/`), as copied into this repo's `content/company-sync` branch (PR #2). PR #2 commits `content/` to this repo as the source copy. It is never published: `_config.yml` excludes `content`, so Jekyll leaves it off the live site, and the site branches copy only the files the site needs out of it.
 - privacy.html: privacy-policy.md word for word. The effective date stays "[the date tinystation.app goes live]" until go-live; that one-line PR is tracked by the CEO.
 - app-ads.txt: byte-identical to store/app-ads.txt.
 - Art: favicons, apple-touch-icon, app-icon-*, og.png (1200x630, feature.png scaled to full width on its own cream ground), feature.png/webp and shot-*.png/webp (540x960 crops of icon-512.png and feature.png) are made from brand/. Real v1 screenshots replace shot-* later with no layout change.
