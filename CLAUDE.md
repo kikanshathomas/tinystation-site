@@ -13,10 +13,10 @@ Built from the tinyterminal-site template. Game content source: kikanshathomas/u
 - Never commit secrets, keys or env files.
 - QA & Security owns every product's changelog (changelog.md / changelog.txt, including store release notes) and punchi.tv's What's New (punchi-site src/lib/whats-new.ts). Other departments do not edit them; QA updates them as its own PR when work ships.
 
-## Placeholders still open (v1)
-ubersoft-company was not readable when v1 was built, so these are marked PLACEHOLDER (HTML comments, and `.ph` / `.ph-tag` on the page) and must be filled from it:
-- privacy.html: the exact text of `games/tiny-station/store/privacy-policy.md`, word for word.
-- app-ads.txt: the exact contents of `games/tiny-station/store/app-ads.txt`.
-- All art (favicons, apple-touch-icon, app-icon-*, og.png, feature.png/webp, shot-*.png/webp): regenerate from `brand/icon-512.png` and `brand/feature.png`. Shots stay 540x960; og.png stays 1200x630 with the art filling the canvas.
-- index.html: the lede, the "What's inside" intro, the feature paragraphs, the stats band numbers, three benefit cards, two FAQ answers and the footer's first legal line, all from play-listing.md v1 facts. Add filled FAQ answers to the FAQPage JSON-LD.
-- `:root` colours: the shared tokens are copied from tinyterminal-site; re-check them against `games/idle-airport/style/tokens.js` and `brand/BRAND.md`.
+## Content (v1, filled 2026-11-17)
+Every v1 placeholder is filled from ubersoft-company commit 28c08c8c (`games/tiny-station/`), as copied into this repo's `content/company-sync` branch (PR #2). `content/` is never committed here; `_config.yml` excludes it in case it is.
+- privacy.html: privacy-policy.md word for word. The effective date stays "[the date tinystation.app goes live]" until go-live; that one-line PR is tracked by the CEO.
+- app-ads.txt: byte-identical to store/app-ads.txt.
+- Art: favicons, apple-touch-icon, app-icon-*, og.png (1200x630, feature.png scaled to full width on its own cream ground), feature.png/webp and shot-*.png/webp (540x960 crops of icon-512.png and feature.png) are made from brand/. Real v1 screenshots replace shot-* later with no layout change.
+- index.html copy: play-listing.md section 1 (short and full description, v1 facts). Never add prices; never claim "no pop-up ads".
+- `--green` (#4f7a62) is the "Tiny" wordmark colour in brand/feature.png. BRAND.md and the spec weren't in the content package; re-check against them when they are.

@@ -1,2 +1,1 @@
-# PLACEHOLDER: replace this whole file with the exact contents of
-# ubersoft-company games/tiny-station/store/app-ads.txt (not readable when this PR was made).
+google.com, pub-5470085056941013, DIRECT, f08c47fec0942fa0
