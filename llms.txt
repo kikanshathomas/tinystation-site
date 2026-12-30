@@ -1,35 +1,43 @@
 # Tiny Station: Idle Trains
 
-> Tiny Station: Idle Trains is a calm, top-down idle game: get every passenger onto the right train before it leaves the platform. Free to play, with ads. Coming soon. A game by Ubersoft. Remove Ads is a one-time purchase. No account: your progress is saved on your phone.
+> Tiny Station: Idle Trains is a calm, top-down idle game: get every passenger onto the right train before it leaves the platform. Free to play, with ads. Coming soon. A game by Ubersoft. Not out yet, so the site has no store link. Remove Ads is a one-time purchase, and there is nothing else to buy. No account: your progress is saved on your phone.
 
-## Website
+- Status: Coming soon. Not out yet; the site has no store link.
+- Platform: Android phones.
+- Price: Free to play, with ads. Remove Ads is a one-time purchase that turns off the full-screen ads, and your 12 daily boosts no longer need a video. No loot boxes, no paid skips and nothing else to buy.
+- Ads: Full-screen ads appear at natural breaks in play, never in your first minutes. An optional rewarded video gives a short coin boost, up to 12 a day.
+- Account and data: No accounts, no sign-in and no analytics in the game. Your progress is saved on your phone. We have no servers for the game.
+- Made by: Ubersoft LLC
+- Contact: support@ubersoft.pro (a person will reply)
 
-- [Home](https://tinystation.app/): Run a tiny station. Get every passenger onto the right train before it leaves the platform. Every picture on the home page is marked: "Early look: a drawn preview, not a screenshot. The finished game may look different."
+### How it plays
+
+Passengers walk in from the street, buy a ticket, pass the barrier gates, check the departure board and head for their platform. Every train runs to a fixed timetable: a clock above each platform counts down, and when it hits zero the train leaves, full or not. Every passenger on board earns coins, with a bonus when the whole train is full.
+
+### Features
+
+- Beat the clock: Each platform has its own departure clock, and trains never wait. Send people to the right platform: a better departure board means fewer wrong turns and fewer missed trains.
+- Run the station: Upgrade the ticket hall, barrier gates, departure board, platforms and the café. Add lanes and staff where the crowd builds up, and watch every part of the station get richer as it levels up.
+- Collect your trains: Collect and level up three trains: the quick two-car Shuttle, the four-car Regional and the six-car Express. Each train has its own seats and perk.
+- Grow your network: Fill departures to open new wings with their own platforms. Open a route to a second station, Ironbridge Central, with an iron-and-glass roof and a clock tower, and build its signal box to run trains closer together.
+- In the game: 2 stations, 6 station types, 3 trains, 12 boosts a day.
+
+### Good to know
+
+- What happens if a train isn't full? It leaves on its clock anyway: trains never wait. Every passenger on board earns coins, with a bonus when the whole train is full.
+- Remove Ads on a new phone: sign in to Google Play with the same Google account, then open the game and go to Settings → Restore purchases. You don't pay again.
+- Delete your data: uninstall the game, or clear its storage in Android settings. Nothing is stored on our side.
+- The pictures on the site: Early look: a drawn preview, not a screenshot. The finished game may look different.
+
+## Pages
+
+- [Home](https://tinystation.app/): What the game is, how it plays, its features and the FAQ.
 - [Coming soon](https://tinystation.app/download.html): Tiny Station: Idle Trains is free to play, with ads, and not out yet.
-- [FAQ](https://tinystation.app/#faq): What happens if a train isn't full? I bought Remove Ads. How do I get it on a new phone? Where is my progress saved? How do I change my ad privacy choices? How do I delete my data?
 
-## Features
+## Policies
 
-- [A calm, top-down idle game](https://tinystation.app/#features): Passengers walk in from the street, buy a ticket, pass the barrier gates, check the departure board and head for their platform. Every train runs to a fixed timetable: a clock above each platform counts down, and when it hits zero the train leaves, full or not. Every passenger on board earns coins, with a bonus when the whole train is full.
-- [Beat the clock](https://tinystation.app/#features): Each platform has its own departure clock, and trains never wait. Send people to the right platform: a better departure board means fewer wrong turns and fewer missed trains. Get everyone on board in time, then watch the next train roll in.
-- [Run the station](https://tinystation.app/#features): Upgrade the ticket hall, barrier gates, departure board, platforms and the café. Add lanes and staff where the crowd builds up, and watch every part of the station get richer as it levels up. At most three upgrade cards at a time, so the next step is always clear.
-- [Collect your trains](https://tinystation.app/#features): Collect and level up three trains: the quick two-car Shuttle, the four-car Regional and the six-car Express. Each train has its own seats and perk. Trains are earned with coins, never sold for money.
-- [Grow your network](https://tinystation.app/#features): Fill departures to open new wings with their own platforms. Open a route to a second station, Ironbridge Central, with an iron-and-glass roof and a clock tower, and build its signal box to run trains closer together. Your first station keeps paying a share of its income through the route.
-
-## Ads and purchases
-
-- [Free, with ads](https://tinystation.app/#benefits): Full-screen ads appear at natural breaks in play, never in your first minutes. An optional rewarded video gives a short coin boost, up to 12 a day.
-- [One fair purchase](https://tinystation.app/#benefits): Remove Ads is a one-time purchase that turns off the full-screen ads, and your 12 daily boosts no longer need a video. No loot boxes, no paid skips and nothing else to buy.
-- [No account, saved on your phone](https://tinystation.app/#benefits): No accounts, no sign-in and no analytics in the game. Your progress is saved on your phone.
-- [Earns while you're away](https://tinystation.app/#benefits): Your station keeps earning while you are away, up to a time limit.
-- [Short calm sessions](https://tinystation.app/#benefits): Check in a few times a day. No timers to wait on and no energy system.
-- [Trains earned, never sold](https://tinystation.app/#benefits): The Shuttle, the Regional and the Express are earned with coins, never sold for money.
-
-## Support
-
-- [Email support@ubersoft.pro](mailto:support@ubersoft.pro): A person will reply.
-- [Privacy policy](https://tinystation.app/privacy.html): What data the game and this website use, and why.
+- [Privacy policy](https://tinystation.app/privacy.html): The game itself collects nothing about you. The only data that leaves your phone is what Google's ad service (AdMob) uses when the game requests or shows an ad. This website counts visits with GoatCounter, without cookies.
 
 ## Optional
 
-- [Ubersoft](https://ubersoft.pro): The company that makes Tiny Station.
+- [Ubersoft](https://ubersoft.pro/): The company that makes Tiny Station and the other Tiny Series games.
